@@ -59,8 +59,10 @@ look at this chud ewwww /j
 <img width="1114" height="958" alt="image" src="https://github.com/user-attachments/assets/5a6ee09d-343b-424c-9783-9e151bf17a23" />
 <br>
 <img width="3132" height="1221" alt="image" src="https://github.com/user-attachments/assets/6227347e-a250-4b92-985f-37f4ca054e41" />
-
-
+<br>
+<img width="829" height="64" alt="image" src="https://github.com/user-attachments/assets/8d917bf3-3869-4e90-ba57-d294eb93a783" />
+<br>
+Where is elijah's mom
 
 
 
