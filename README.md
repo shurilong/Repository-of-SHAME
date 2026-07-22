@@ -65,6 +65,11 @@ look at this chud ewwww /j
 Where is elijah's mom
 <BR>
 <img width="1979" height="928" alt="image" src="https://github.com/user-attachments/assets/2f2f9728-bf0b-4274-b7de-bb90e5b5fc87" />
+<br>
+<br>
+
+<img width="893" height="424" alt="image" src="https://github.com/user-attachments/assets/97f331c7-fb67-4860-8f0f-562d1263a820" />
+
 
 
 
