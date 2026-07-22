@@ -69,6 +69,10 @@ Where is elijah's mom
 <br>
 
 <img width="893" height="424" alt="image" src="https://github.com/user-attachments/assets/97f331c7-fb67-4860-8f0f-562d1263a820" />
+<br>
+<br>
+<img width="1792" height="1336" alt="image" src="https://github.com/user-attachments/assets/7c1cc56f-0eb4-4eb0-b83d-cab18a5c3272" />
+
 
 
 
