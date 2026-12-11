@@ -1,3 +1,6 @@
+__DONNE SHUT UP__ /J 
+—Eli
+
 ## KIT AND ELIJAH IM OUT TO GET YOU BOTH 
 <img width="1892" height="1554" alt="image" src="https://github.com/user-attachments/assets/3aead3dc-e88b-4104-bf6a-4aff15a160e5" />
 Guess my favorite phighter guys (you'll never know..)
